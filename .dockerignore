@@ -1,47 +1,52 @@
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.db
+# Environment files and secrets
+.env*
 
-# Virtual environments
-.env
-.venv
-venv/
-ENV/
-env/
+# Git
+.git/
+.gitignore
+.gitattributes
 
-# Alembic cache
-alembic/*.pyc
-alembic/__pycache__/
-alembic/versions/__pycache__/
-
-# Logs
-*.log
-
-# Build / distribution
-dist/
-build/
-*.egg-info/
-.eggs/
-
-# Tests / Coverage
+# Tests
+tests/
 .coverage
 .pytest_cache/
 htmlcov/
 coverage.xml
 .tox/
 
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Logs
+*.log
+
+# Build and distribution
+dist/
+build/
+*.egg-info/
+.eggs/
+
 # Type checker
 .mypy_cache/
 .dmypy.json
 dmypy.json
 
-# Git / VCS
-.git/
-.gitignore
-.gitattributes
+# Documentation
+*.md
+docs/
+
+# CI/CD
+.github/
+.gitlab-ci.yml
 
 # IDE / Editor
 .vscode/
@@ -51,15 +56,11 @@ dmypy.json
 *.iml
 .DS_Store
 
-# Documentation
-*.md
-docs/
-README.md
-
-# CI/CD
-.github/
-.gitlab-ci.yml
-
-# Other
+# Local databases
+*.db
 *.sqlite
 *.sqlite3
+
+# Docker configuration files
+Dockerfile*
+.dockerignore
